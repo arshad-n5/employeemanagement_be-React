@@ -1,0 +1,39 @@
+{
+  "employeeDetails": [
+    {
+      "name": "Akash",
+      "age": "26",
+      "department": "IT",
+      "salary": "50000",
+      "id": 1
+    },
+    {
+      "name": "Jeevan",
+      "age": "32",
+      "department": "Marketing",
+      "salary": "35000",
+      "id": 2
+    },
+    {
+      "name": "Arjun",
+      "age": "25",
+      "department": "IT",
+      "salary": "25000",
+      "id": 3
+    },
+    {
+      "name": "Akshay",
+      "age": "30",
+      "department": "Marketing",
+      "salary": "30000",
+      "id": 4
+    },
+    {
+      "name": "Ashwin",
+      "age": "24",
+      "department": "HR",
+      "salary": "39000",
+      "id": 5
+    }
+  ]
+}    
